@@ -1,0 +1,25 @@
+:root {
+  color: black;
+  background-color: white;
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  
+  
+}
+
+nav a.active {
+  background-image: linear-gradient(to right, #c084fc, #8b5cf6);
+  background-clip: text;
+  color: transparent;
+  position: relative; 
+  text-decoration: none;
+}
+
+nav a.active::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background-image: linear-gradient(to right, #c084fc, #8b5cf6);
+}
