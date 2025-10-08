@@ -22,8 +22,6 @@ const Apps = () => {
         </div>
 
       </Suspense>
-
-      <button>All Button</button>
     
     
     </div>
