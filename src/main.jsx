@@ -15,9 +15,19 @@ const router = createBrowserRouter([
     path: "/",
     Component: Root,
     children: [
-      {index: true, Component: Home},
-      {path: "apps", Component:Apps},
-      {path: "installation", Component: Installation}
+      {
+        index: true, 
+        Component: Home
+      },
+      {
+        path: "apps",
+        loader:() => fetch('apps.json'),
+        Component:Apps},
+
+      {
+        path: "installation", 
+        Component: Installation
+      }
     ]
 
   }
@@ -25,6 +35,6 @@ const router = createBrowserRouter([
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <RouterProvider router={router} />,
+    <RouterProvider router={router} />
   </StrictMode>,
 )

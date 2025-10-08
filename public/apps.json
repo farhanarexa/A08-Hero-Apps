@@ -1,0 +1,362 @@
+[
+  {
+    "image": "https://i.postimg.cc/L8XtNkwW/1759929199.png",
+    "title": "SnapPic",
+    "companyName": "PixelWorks",
+    "id": 1,
+    "description": "SnapPic is your ultimate AI-powered photo editor that transforms ordinary moments into extraordinary masterpieces. With intelligent one-tap filters, professional-grade retouching tools, and automatic color balancing, your photos will always look stunning. The app also offers background removal, object erasing, and face enhancement powered by smart algorithms. Whether you’re an influencer editing selfies or a designer creating content, SnapPic helps you craft visually beautiful images effortlessly. Plus, with cloud sync and offline mode, your creativity travels with you anywhere.",
+    "size": 85,
+    "reviews": 12845,
+    "ratingAvg": 4.6,
+    "downloads": 5000000,
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 700 },
+      { "name": "3 star", "count": 1200 },
+      { "name": "4 star", "count": 3400 },
+      { "name": "5 star", "count": 7145 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/d3YXyNW9/1759929444.png",
+    "title": "NoteMate",
+    "companyName": "BrightSoft",
+    "id": 2,
+    "description": "NoteMate is a smart and flexible note-taking app designed to keep your life organized. Capture thoughts, ideas, and tasks in seconds using text, audio, or photos. The app supports Markdown, handwriting, and cloud backup, ensuring that your notes are accessible and safe. You can also create notebooks, pin important entries, and collaborate in real time. With cross-platform sync and offline editing, NoteMate adapts to your workflow — perfect for students, writers, and professionals who value clarity and productivity.",
+    "size": 45,
+    "reviews": 9870,
+    "ratingAvg": 4.2,
+    "downloads": 2000000,
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 600 },
+      { "name": "3 star", "count": 1300 },
+      { "name": "4 star", "count": 2700 },
+      { "name": "5 star", "count": 4970 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/4yHdYd0C/1759929742.png",
+    "title": "FitTrack",
+    "companyName": "HealthWave",
+    "id": 3,
+    "description": "FitTrack helps you take control of your health journey by tracking workouts, calories, and progress over time. The app includes step counting, sleep monitoring, and goal tracking features that sync seamlessly with popular fitness devices. Its AI coach provides personalized workout suggestions and daily motivation to help you stay consistent. Detailed graphs and performance summaries let you visualize your fitness growth and push your limits safely. Whether you're a beginner or athlete, FitTrack ensures that fitness becomes a sustainable habit, not a chore.",
+    "size": 120,
+    "reviews": 6540,
+    "ratingAvg": 4.5,
+    "downloads": 1500000,
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 500 },
+      { "name": "3 star", "count": 800 },
+      { "name": "4 star", "count": 2100 },
+      { "name": "5 star", "count": 2930 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/pX2VNs2k/1759929887.png",
+    "title": "MusicFlow",
+    "companyName": "TuneLab",
+    "id": 4,
+    "description": "MusicFlow lets you experience the joy of music like never before. Discover trending tracks, curated playlists, and hidden gems based on your listening style. It features high-quality streaming, offline downloads, and cross-device sync so you never miss a beat. The intelligent recommendation engine learns your preferences and builds playlists automatically. Whether you're working out, relaxing, or studying, MusicFlow creates the perfect soundtrack for every moment. Enjoy lyrics in real-time and connect with friends to share your playlists instantly.",
+    "size": 95,
+    "reviews": 45210,
+    "ratingAvg": 4.8,
+    "downloads": 10000000,
+    "ratings": [
+      { "name": "1 star", "count": 1000 },
+      { "name": "2 star", "count": 2000 },
+      { "name": "3 star", "count": 3100 },
+      { "name": "4 star", "count": 8500 },
+      { "name": "5 star", "count": 30610 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/9Md4bzpr/1759930264.png",
+    "title": "QuickScan",
+    "companyName": "DocuTech",
+    "id": 5,
+    "description": "QuickScan is the fastest way to digitize and organize your paperwork. Use your phone camera to scan receipts, contracts, or handwritten notes into crystal-clear digital copies. The app automatically detects borders, removes shadows, and enhances text readability. With built-in OCR, you can extract and copy text from any scanned page in seconds. QuickScan also supports secure PDF export, batch scanning, and instant sharing, making it perfect for professionals and students who want to stay organized effortlessly.",
+    "size": 60,
+    "reviews": 21100,
+    "ratingAvg": 4.4,
+    "downloads": 6000000,
+    "ratings": [
+      { "name": "1 star", "count": 900 },
+      { "name": "2 star", "count": 1300 },
+      { "name": "3 star", "count": 2100 },
+      { "name": "4 star", "count": 5000 },
+      { "name": "5 star", "count": 9800 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/yds6Vjmq/1759930348.png",
+    "title": "FoodieFind",
+    "companyName": "TasteZone",
+    "id": 6,
+    "description": "FoodieFind helps you explore culinary experiences around you. Discover top-rated restaurants, browse menus with photos, and read authentic customer reviews before making a reservation. The app uses real-time location tracking to suggest dining options based on your cravings and budget. You can also order takeout, earn loyalty rewards, and save your favorite spots for next time. Whether you’re planning a date night or a quick lunch, FoodieFind ensures every meal is memorable.",
+    "size": 70,
+    "reviews": 18200,
+    "ratingAvg": 4.3,
+    "downloads": 4000000,
+    "ratings": [
+      { "name": "1 star", "count": 800 },
+      { "name": "2 star", "count": 1100 },
+      { "name": "3 star", "count": 2300 },
+      { "name": "4 star", "count": 4700 },
+      { "name": "5 star", "count": 9300 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/g04QZK9j/1759930429.png",
+    "title": "Taskify",
+    "companyName": "Organix Labs",
+    "id": 7,
+    "description": "Taskify is your personal productivity assistant designed to keep you organized and on track. Manage daily tasks, create project boards, and set smart reminders that adapt to your workflow. The app integrates with calendars, email, and cloud services, ensuring nothing slips through the cracks. Collaboration tools let teams assign and track progress seamlessly. With data visualization dashboards and progress streaks, Taskify helps you stay productive and motivated without feeling overwhelmed.",
+    "size": 55,
+    "reviews": 8700,
+    "ratingAvg": 4.1,
+    "downloads": 1200000,
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 800 },
+      { "name": "3 star", "count": 1400 },
+      { "name": "4 star", "count": 2500 },
+      { "name": "5 star", "count": 3600 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/j5ppxS0P/1759930504.png",
+    "title": "TravelGo",
+    "companyName": "SkyBound",
+    "id": 8,
+    "description": "TravelGo is an all-in-one travel planner that simplifies your journeys from start to finish. Find and book flights, hotels, car rentals, and tours in a single app. Built-in maps and currency converters help you navigate foreign destinations easily. Get real-time flight alerts, weather forecasts, and local travel tips personalized to your location. Whether you’re backpacking across countries or booking a business trip, TravelGo makes traveling seamless, affordable, and unforgettable.",
+    "size": 100,
+    "reviews": 29340,
+    "ratingAvg": 4.7,
+    "downloads": 8000000,
+    "ratings": [
+      { "name": "1 star", "count": 1000 },
+      { "name": "2 star", "count": 1500 },
+      { "name": "3 star", "count": 2500 },
+      { "name": "4 star", "count": 5800 },
+      { "name": "5 star", "count": 18540 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/NMDXY5rd/1759930571.png",
+    "title": "MindEase",
+    "companyName": "CalmTech",
+    "id": 9,
+    "description": "MindEase helps you find calm and balance through guided meditation, stress relief sessions, and sleep sounds. Designed by mental health experts, the app includes breathing exercises, mindfulness challenges, and mood journals that adapt to your lifestyle. With soothing visuals, progress tracking, and AI-powered relaxation recommendations, MindEase supports better sleep, focus, and overall emotional well-being. It's like having a personal mental wellness coach in your pocket.",
+    "size": 80,
+    "reviews": 32100,
+    "ratingAvg": 4.9,
+    "downloads": 9000000,
+    "ratings": [
+      { "name": "1 star", "count": 700 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 1500 },
+      { "name": "4 star", "count": 4900 },
+      { "name": "5 star", "count": 24600 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/wvRB4MQX/Gemini-Generated-Image-3tph5y3tph5y3tph.png",
+    "title": "Learnly",
+    "companyName": "EduSpace",
+    "id": 10,
+    "description": "Learnly transforms the way you learn with thousands of interactive video lessons across various topics — from coding and science to design and business. Each course includes step-by-step exercises, live Q&A sessions, and progress tracking to help you master skills faster. The platform also offers certifications and learning paths tailored to your career goals. Learnly’s gamified experience keeps you motivated while building knowledge that lasts a lifetime.",
+    "size": 110,
+    "reviews": 15400,
+    "ratingAvg": 4.5,
+    "downloads": 5000000,
+    "ratings": [
+      { "name": "1 star", "count": 600 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 1800 },
+      { "name": "4 star", "count": 4000 },
+      { "name": "5 star", "count": 9100 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/nzJWgwvs/1759930976.png",
+    "title": "EcoTrack",
+    "companyName": "Greenify",
+    "id": 11,
+    "description": "EcoTrack helps you understand your environmental impact and make sustainable lifestyle choices. Track your carbon footprint, monitor your daily habits, and get actionable tips to reduce waste and save energy. The app includes eco-friendly challenges, progress badges, and community goals to inspire change. With easy-to-read analytics, EcoTrack empowers you to live greener and contribute to a healthier planet every day.",
+    "size": 65,
+    "reviews": 6200,
+    "ratingAvg": 4.0,
+    "downloads": 800000,
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 600 },
+      { "name": "3 star", "count": 1300 },
+      { "name": "4 star", "count": 1800 },
+      { "name": "5 star", "count": 2200 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/Z5NVmxY3/1759931044.png",
+    "title": "SafeVault",
+    "companyName": "SecureBase",
+    "id": 12,
+    "description": "SafeVault provides a secure and private space to store your passwords, personal photos, and sensitive documents. Protected with military-grade encryption and biometric authentication, your data stays safe at all times. The app automatically generates strong passwords, syncs securely across devices, and allows you to back up everything in encrypted form. Simple, reliable, and built for privacy-first users, SafeVault ensures your peace of mind.",
+    "size": 90,
+    "reviews": 10120,
+    "ratingAvg": 4.3,
+    "downloads": 2300000,
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 700 },
+      { "name": "3 star", "count": 1600 },
+      { "name": "4 star", "count": 2800 },
+      { "name": "5 star", "count": 4620 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/525Lp72X/1759931131.png",
+    "title": "GameHub",
+    "companyName": "PlayVerse",
+    "id": 13,
+    "description": "GameHub connects you to the world of gaming like never before. Explore trending games, watch gameplay videos, read reviews, and join global gamer communities. The app also offers leaderboards, news updates, and exclusive events for players. With smart recommendations based on your interests, GameHub ensures you never miss the next big title. Whether you play on mobile, console, or PC, GameHub is your central hub for everything gaming.",
+    "size": 130,
+    "reviews": 45800,
+    "ratingAvg": 4.7,
+    "downloads": 15000000,
+    "ratings": [
+      { "name": "1 star", "count": 1200 },
+      { "name": "2 star", "count": 2100 },
+      { "name": "3 star", "count": 3500 },
+      { "name": "4 star", "count": 8800 },
+      { "name": "5 star", "count": 30200 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/MTnYs7L4/1759931204.png",
+    "title": "PhotoCraft",
+    "companyName": "Artify",
+    "id": 14,
+    "description": "PhotoCraft gives you professional creative control over your images. From AI-powered filters and gradient overlays to tone adjustments and artistic effects, the app is built for photographers and designers who want more than basic editing. Batch processing and layer support make it powerful, while an intuitive interface keeps it easy to use. Whether you’re building an online portfolio or editing vacation shots, PhotoCraft turns your imagination into reality.",
+    "size": 75,
+    "reviews": 9800,
+    "ratingAvg": 4.4,
+    "downloads": 2800000,
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 800 },
+      { "name": "3 star", "count": 1600 },
+      { "name": "4 star", "count": 3000 },
+      { "name": "5 star", "count": 3900 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/CKzDYF41/1759931277.png",
+    "title": "Readify",
+    "companyName": "BookNest",
+    "id": 15,
+    "description": "Readify is the ultimate reading companion for book lovers. Access thousands of eBooks across genres, highlight favorite passages, and personalize your reading experience with adjustable fonts and dark mode. The app syncs across devices, allowing you to start on your phone and continue on your tablet seamlessly. With daily reading goals, community discussions, and AI-driven book suggestions, Readify helps you rediscover the joy of reading every day.",
+    "size": 85,
+    "reviews": 17600,
+    "ratingAvg": 4.6,
+    "downloads": 7000000,
+    "ratings": [
+      { "name": "1 star", "count": 600 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 1500 },
+      { "name": "4 star", "count": 4500 },
+      { "name": "5 star", "count": 9100 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/prqXpjWx/1759931352.png",
+    "title": "Budgetly",
+    "companyName": "FinSoft",
+    "id": 16,
+    "description": "Budgetly is your smart financial assistant that helps you track expenses, set savings goals, and manage your budget effortlessly. Connect your bank accounts to view real-time spending and receive insights into your financial habits. Visual charts, alerts, and spending limits keep you accountable while helping you achieve financial stability. With data encryption and secure backups, Budgetly ensures your financial data stays safe while empowering you to save more effectively.",
+    "size": 50,
+    "reviews": 8400,
+    "ratingAvg": 4.2,
+    "downloads": 1600000,
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 700 },
+      { "name": "3 star", "count": 1300 },
+      { "name": "4 star", "count": 2600 },
+      { "name": "5 star", "count": 3400 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/ht8Zx0Ff/1759931465.png",
+    "title": "NewsEdge",
+    "companyName": "InfoWave",
+    "id": 17,
+    "description": "NewsEdge keeps you informed with breaking news and in-depth analysis from trusted global sources. The app’s AI algorithm curates personalized news feeds across politics, business, tech, entertainment, and sports. With offline reading, audio summaries, and push notifications for urgent updates, you’ll never miss important stories. Simple, modern, and distraction-free — NewsEdge is your smarter way to stay updated in today’s fast-paced world.",
+    "size": 65,
+    "reviews": 12500,
+    "ratingAvg": 4.3,
+    "downloads": 3000000,
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 800 },
+      { "name": "3 star", "count": 1600 },
+      { "name": "4 star", "count": 3800 },
+      { "name": "5 star", "count": 5800 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/vT9kKFK5/1759931541.png",
+    "title": "WorkHive",
+    "companyName": "TeamConnect",
+    "id": 18,
+    "description": "WorkHive is a collaboration tool that helps remote teams communicate, manage tasks, and track productivity all in one place. Organize projects with Kanban boards, share files instantly, and hold video meetings seamlessly. Smart notifications ensure that you focus only on what matters most. The app integrates with Slack, Google Drive, and Trello, making it the perfect digital workspace for modern teams.",
+    "size": 150,
+    "reviews": 19400,
+    "ratingAvg": 4.5,
+    "downloads": 4500000,
+    "ratings": [
+      { "name": "1 star", "count": 700 },
+      { "name": "2 star", "count": 1100 },
+      { "name": "3 star", "count": 1900 },
+      { "name": "4 star", "count": 4400 },
+      { "name": "5 star", "count": 9300 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/x8Stcksk/1759931614.png",
+    "title": "PetPal",
+    "companyName": "FurTech",
+    "id": 19,
+    "description": "PetPal makes pet care easier and more joyful. Keep track of feeding schedules, vet appointments, and vaccinations with reminders that never let you miss a date. The app includes a pet health log, photo diary, and community for sharing pet stories. You can also find nearby pet services like groomers, trainers, and emergency clinics. Designed with love for animal lovers, PetPal keeps both you and your furry friends happy and healthy.",
+    "size": 90,
+    "reviews": 9700,
+    "ratingAvg": 4.4,
+    "downloads": 2400000,
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 700 },
+      { "name": "3 star", "count": 1300 },
+      { "name": "4 star", "count": 3100 },
+      { "name": "5 star", "count": 4200 }
+    ]
+  },
+  {
+    "image": "https://i.postimg.cc/BntcZcS9/1759931689.png",
+    "title": "ShopSmart",
+    "companyName": "Dealify",
+    "id": 20,
+    "description": "ShopSmart helps you shop smarter with live price tracking, coupon alerts, and AI-powered deal recommendations. The app scans thousands of stores to compare prices and notify you of discounts on your favorite products. You can also earn cashback on purchases and manage wishlists easily. With secure checkout and seamless integration with popular retailers, ShopSmart makes saving money effortless.",
+    "size": 100,
+    "reviews": 21400,
+    "ratingAvg": 4.6,
+    "downloads": 7000000,
+    "ratings": [
+      { "name": "1 star", "count": 600 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 1700 },
+      { "name": "4 star", "count": 4300 },
+      { "name": "5 star", "count": 12900 }
+    ]
+  }
+]
