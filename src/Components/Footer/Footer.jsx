@@ -5,7 +5,7 @@ import logo from '../../assets/logo.png';
 const Footer = () => {
     return (
         <div>
-            <footer className="footer footer-horizontal footer-center p-10" style={{ background: 'linear-gradient(to right, #c084fc, #8b5cf6)', color: '#ffffff' }}>
+            <footer className="footer footer-horizontal footer-center p-10 bg-gradient-to-r from-indigo-600 to-purple-500 text-white mt-10">
                 <aside>
                    <img className='w-20' src={logo} alt="" />
                     <p className="font-bold text-2xl">

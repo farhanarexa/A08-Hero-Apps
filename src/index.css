@@ -7,7 +7,7 @@
 }
 
 nav a.active {
-  background-image: linear-gradient(to right, #c084fc, #8b5cf6);
+  background-image: linear-gradient(to right, #8856fd, #ab5bfb);
   background-clip: text;
   color: transparent;
   position: relative; 
@@ -21,5 +21,6 @@ nav a.active::after {
   left: 0;
   width: 100%;
   height: 2px;
-  background-image: linear-gradient(to right, #c084fc, #8b5cf6);
+  background-image: linear-gradient(to right, #8856fd, #ab5bfb);
 }
+
