@@ -7,12 +7,18 @@ const Apps = () => {
   const [searchTerm, setSearchTerm] = useState('');
 
   const filteredApps = useMemo(() => {
-    if (!searchTerm.trim()) return appData;
+    
+    const safeAppData = Array.isArray(appData) ? appData : [];
+
+    if (!searchTerm.trim()) {
+      return safeAppData;
+    }
+
     const term = searchTerm.toLowerCase();
-    return appData.filter(app =>
-      app.title.toLowerCase().includes(term)
+    return safeAppData.filter(app =>
+      app.title?.toLowerCase().includes(term)
     );
-  }, [searchTerm, appData]);
+  }, [appData, searchTerm]);
 
   return (
     <div className="container mx-auto px-4 sm:px-6 md:px-10 py-6 sm:py-8 md:py-10">
