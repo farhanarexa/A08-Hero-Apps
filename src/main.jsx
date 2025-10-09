@@ -8,6 +8,7 @@ import Root from './Components/Root/Root.jsx';
 import Home from './Components/Home/Home.jsx';
 import Installation from './Components/Installation/Installation.jsx';
 import Apps from './Components/Apps/Apps.jsx';
+import AppDetails from './Components/Apps/AppDetails.jsx';
 
 
 const router = createBrowserRouter([
@@ -17,7 +18,6 @@ const router = createBrowserRouter([
     children: [
       {
         index: true, 
-        // Component: Home
         loader:() => fetch('apps.json'),
         Component:Home
       },
@@ -29,6 +29,11 @@ const router = createBrowserRouter([
       {
         path: "installation", 
         Component: Installation
+      },
+      {
+        path: "appdetails/:id", 
+        loader:() => fetch('/apps.json'),
+        Component: AppDetails
       }
     ]
 
