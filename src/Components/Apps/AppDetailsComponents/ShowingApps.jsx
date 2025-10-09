@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import download from '../../../assets/icon-downloads.png';
 import ratings from '../../../assets/icon-ratings.png';
 import review from '../../../assets/icon-review.png';
@@ -11,23 +11,27 @@ const formatNumber = (num) => {
 };
 
 const ShowingApps = ({ singleApp }) => {
-    const { image, title, companyName, downloads, ratingAvg, reviews, size } = singleApp;
+    const { id, image, title, companyName, downloads, ratingAvg, reviews, size } = singleApp;
     const [isInstalled, setIsInstalled] = useState(false);
     const [showToast, setShowToast] = useState(false);
 
-    const handleInstall = () => {
-        setIsInstalled(true); // disables button & changes text
-        setShowToast(true);
+    useEffect(() => {
+        const storedApps = JSON.parse(localStorage.getItem('storeApp') || '[]');
+        const alreadyInstalled = storedApps.some(app => app.id === id);
+        setIsInstalled(alreadyInstalled);
+    }, [id]);
 
-        // Hide toast after 3 seconds
+    const handleInstall = () => {
+        setIsInstalled(true);
+        setShowToast(true);
+        const storedApps = JSON.parse(localStorage.getItem('storeApp') || '[]');
+        localStorage.setItem('storeApp', JSON.stringify([...storedApps, singleApp]));
         setTimeout(() => setShowToast(false), 3000);
     };
 
     return (
         <div>
-
             {showToast && (
-
                 <div className="fixed top-4 right-4 z-50 bg-gradient-to-r from-indigo-600 to-purple-600 text-white px-6 py-3 rounded-lg shadow-lg mt-10">
                     <span>✅ {title} installed successfully!</span>
                 </div>
@@ -70,14 +74,14 @@ const ShowingApps = ({ singleApp }) => {
                             </div>
                         </div>
 
-
                         <button
                             onClick={handleInstall}
                             disabled={isInstalled}
-                            className={`mt-10 text-lg p-3 rounded-lg font-bold transition-all ${isInstalled
-                                ? 'bg-gray-400 text-gray-200 cursor-not-allowed'
-                                : 'bg-green-600 hover:bg-green-700 text-white'
-                                }`}
+                            className={`mt-10 text-lg p-3 rounded-lg font-bold transition-all ${
+                                isInstalled
+                                    ? 'bg-gray-400 text-gray-200 cursor-not-allowed'
+                                    : 'bg-green-600 hover:bg-green-700 text-white'
+                            }`}
                         >
                             {isInstalled ? 'Installed' : `Install Now (${size} MB)`}
                         </button>

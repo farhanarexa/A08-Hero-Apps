@@ -6,7 +6,7 @@ import hero from '../../assets/hero.png'
 const HeroSection = () => {
     return (
         <div className="px-4 sm:px-6 lg:px-8">
-            <h2 className='text-4xl sm:text-5xl font-bold text-center mt-16 sm:mt-20'>We Build <br /><span className='bg-gradient-to-r from-[#8856fd] to-[#ab5bfb] bg-clip-text text-transparent'>Productive</span> Apps</h2>
+            <h2 className='text-4xl sm:text-5xl font-bold text-center mt-15 sm:mt-15'>We Build <br /><span className='bg-gradient-to-r from-[#8856fd] to-[#ab5bfb] bg-clip-text text-transparent'>Productive</span> Apps</h2>
             
             <p className='text-center mt-4 sm:mt-5 text-base sm:text-lg px-2 sm:px-0'>At HERO.IO, we craft innovative apps designed to make everyday life simpler, smarter, and more exciting. <br className='hidden sm:inline' /> Our goal is to turn your ideas into digital experiences that truly make an impact.</p>
 
