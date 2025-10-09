@@ -2,11 +2,10 @@ import React from 'react';
 import logo from '../../assets/logo.png';
 import { Link, NavLink } from 'react-router';
 
-
 const Header = () => {
     return (
         <div>
-            <div className="navbar  shadow-sm px-20">
+            <div className="navbar shadow-sm px-4 sm:px-6 md:px-10 lg:px-20">
                 <div className="navbar-start">
                     <div className="dropdown">
                         <div tabIndex={0} className="btn btn-ghost lg:hidden">
@@ -64,8 +63,8 @@ const Header = () => {
                     </div>
 
                     <div className="flex items-center">
-                        <Link to="/" className="flex items-center  text-xl cursor-pointer font-bold">
-                            <img className="w-8" src={logo} alt="Hero.IO Logo" />
+                        <Link to="/" className="flex items-center text-lg sm:text-xl cursor-pointer font-bold">
+                            <img className="w-7 sm:w-8" src={logo} alt="Hero.IO Logo" />
                             <span className="ml-2 bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent">Hero.IO</span>
                         </Link>
                     </div>
@@ -73,10 +72,10 @@ const Header = () => {
                 </div>
 
 
-                <div className="navbar-center  hidden lg:flex">
+                <div className="navbar-center hidden lg:flex">
                     <nav className='font-bold'>
                         <NavLink to='/'>Home</NavLink>
-                        <NavLink className='mx-7' to='/apps'>Apps</NavLink>
+                        <NavLink className='mx-5 sm:mx-7' to='/apps'>Apps</NavLink>
                         <NavLink to='/installation'>Installation</NavLink>
                     </nav>
                 </div>
@@ -86,15 +85,18 @@ const Header = () => {
                     <a
                         href="https://github.com/farhanarexa"
                         target="_blank"
-                        className="flex items-center justify-center px-3 py-1 border border-gray-300 rounded-lg  bg-gradient-to-r from-indigo-600 to-purple-600  hover:bg-gradient-to-r hover:from-indigo-700 hover:to-purple-700 transition-colors w-full sm:w-auto text-white"
+                        rel="noopener noreferrer"
+                        className="hidden lg:flex items-center justify-center px-3 py-1 border border-gray-300 rounded-lg bg-gradient-to-r from-indigo-600 to-purple-600 hover:bg-gradient-to-r hover:from-indigo-700 hover:to-purple-700 transition-colors text-white text-sm sm:text-base"
                     >
-                        <img className="w-9" src="https://img.icons8.com/?size=100&id=4Z2nCrz5iPY2&format=png&color=FFFFFF" alt="" />
-                        Contribute
+                        <img className="w-8 sm:w-9" src="https://img.icons8.com/?size=100&id=4Z2nCrz5iPY2&format=png&color=FFFFFF" alt="Contribute" />
+                        <span className="ml-2">Contribute</span>
                     </a>
 
                     <a
                         href="https://github.com/farhanarexa"
-                        target="_blank"                        className="btn btn-ghost lg:hidden"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="btn btn-ghost lg:hidden"
                     >
                         <img
                             className="w-6"
