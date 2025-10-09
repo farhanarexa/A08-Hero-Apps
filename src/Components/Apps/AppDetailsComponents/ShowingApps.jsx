@@ -37,16 +37,16 @@ const ShowingApps = ({ singleApp }) => {
                 </div>
             )}
 
-            <div className="mt-10 mx-20">
-                <div className="flex gap-10 border-b border-gray-300 pb-5">
+            <div className="mt-10 mx-4 sm:mx-10 md:mx-20">
+                <div className="flex flex-col md:flex-row gap-6 md:gap-10 border-b border-gray-300 pb-5">
                     <div>
-                        <img className="w-[24rem]" src={image} alt={title} />
+                        <img className="w-full max-w-[24rem] h-auto" src={image} alt={title} />
                     </div>
 
-                    <div>
-                        <div className="border-b border-gray-300 pb-10">
-                            <h2 className="text-4xl font-bold">{title}</h2>
-                            <p className="text-gray-500 text-xl pt-2">
+                    <div className="w-full">
+                        <div className="border-b border-gray-300 pb-6 md:pb-10">
+                            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold">{title}</h2>
+                            <p className="text-gray-500 text-base sm:text-lg md:text-xl pt-2">
                                 Developed by{' '}
                                 <span className="font-bold bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent">
                                     {companyName}
@@ -54,30 +54,30 @@ const ShowingApps = ({ singleApp }) => {
                             </p>
                         </div>
 
-                        <div className="flex gap-20 mt-15">
+                        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-20 mt-8 md:mt-15">
                             <div>
-                                <img className="w-10" src={download} alt="Downloads" />
-                                <p className="text-base mt-2">Downloads</p>
-                                <p className="font-extrabold text-3xl mt-2">{formatNumber(downloads)}</p>
+                                <img className="w-8 sm:w-10 mx-auto" src={download} alt="Downloads" />
+                                <p className="text-sm sm:text-base mt-2 text-center">Downloads</p>
+                                <p className="font-extrabold text-2xl sm:text-3xl mt-2 text-center">{formatNumber(downloads)}</p>
                             </div>
 
                             <div>
-                                <img className="w-10" src={ratings} alt="Average Ratings" />
-                                <p className="text-base mt-2">Average Ratings</p>
-                                <p className="font-extrabold text-3xl mt-2">{ratingAvg}</p>
+                                <img className="w-8 sm:w-10 mx-auto" src={ratings} alt="Average Ratings" />
+                                <p className="text-sm sm:text-base mt-2 text-center">Average Ratings</p>
+                                <p className="font-extrabold text-2xl sm:text-3xl mt-2 text-center">{ratingAvg}</p>
                             </div>
 
                             <div>
-                                <img className="w-10" src={review} alt="Total Reviews" />
-                                <p className="text-base mt-2">Total Reviews</p>
-                                <p className="font-extrabold text-3xl mt-2">{formatNumber(reviews)}</p>
+                                <img className="w-8 sm:w-10 mx-auto" src={review} alt="Total Reviews" />
+                                <p className="text-sm sm:text-base mt-2 text-center">Total Reviews</p>
+                                <p className="font-extrabold text-2xl sm:text-3xl mt-2 text-center">{formatNumber(reviews)}</p>
                             </div>
                         </div>
 
                         <button
                             onClick={handleInstall}
                             disabled={isInstalled}
-                            className={`mt-10 text-lg p-3 rounded-lg font-bold transition-all ${
+                            className={`mt-8 md:mt-10 text-base sm:text-lg p-3 rounded-lg font-bold transition-all w-full sm:w-auto ${
                                 isInstalled
                                     ? 'bg-gray-400 text-gray-200 cursor-not-allowed'
                                     : 'bg-green-600 hover:bg-green-700 text-white'

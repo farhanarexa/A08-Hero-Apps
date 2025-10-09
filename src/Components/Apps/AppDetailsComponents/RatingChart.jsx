@@ -19,8 +19,8 @@ const RatingChart = ({ singleApp }) => {
 
   return (
     <div className="mt-8 mb-10 mx-4 sm:mx-6 lg:mx-20">
-      <h3 className="text-lg sm:text-2xl font-bold mb-4">Ratings</h3>
-      <div className="h-64 sm:h-70">
+      <h3 className="text-lg sm:text-xl md:text-2xl font-bold mb-4">Ratings</h3>
+      <div className="h-56 sm:h-64 md:h-70">
         <ResponsiveContainer width="100%" height="100%">
           <BarChart
             data={sortedRatings}
@@ -31,7 +31,7 @@ const RatingChart = ({ singleApp }) => {
             <YAxis
               type="category"
               dataKey="name"
-              tick={{ fontSize: 12, sm: 14 }}
+              tick={{ fontSize: 12 }}
               tickFormatter={(value) => value.replace(' star', ' ★')}
             />
             <Tooltip />

@@ -1,26 +1,34 @@
-import React, { Suspense } from 'react';
+import React, { Suspense, useState, useMemo } from 'react';
 import App from './App';
 import { useLoaderData } from 'react-router';
-// import spinner from '../../assets/logo.png';
 
 const Apps = () => {
   const appData = useLoaderData();
+  const [searchTerm, setSearchTerm] = useState('');
+
+  const filteredApps = useMemo(() => {
+    if (!searchTerm.trim()) return appData;
+    const term = searchTerm.toLowerCase();
+    return appData.filter(app =>
+      app.title.toLowerCase().includes(term)
+    );
+  }, [searchTerm, appData]);
 
   return (
-    <div className="container mx-auto px-10 py-6 sm:py-8 md:py-10">
-      <h2 className="text-5xl font-bold text-center mt-16 sm:mt-20">Our All Applications</h2>
+    <div className="container mx-auto px-4 sm:px-6 md:px-10 py-6 sm:py-8 md:py-10">
+      <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold text-center mt-12 sm:mt-16 md:mt-20">Our All Applications</h2>
 
-      <p className="text-center mt-4 sm:mt-5 text-xl sm:text-lg px-2 sm:px-0 text-[#627382] mb-10">
+      <p className="text-center mt-3 sm:mt-4 md:mt-5 text-base sm:text-lg md:text-xl px-2 sm:px-0 text-[#627382] mb-8 md:mb-10">
         Explore All Apps on the Market developed by us. We code for Millions
       </p>
 
-      <div className='flex justify-between items-center mb-3'>
+      <div className='flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 mb-4 md:mb-3'>
         <div>
-          <p className='text-[#627382] text-lg font-bold '>({appData.length}) Apps Found</p>
+          <p className='text-[#627382] text-base sm:text-lg font-bold'>({filteredApps.length}) Apps Found</p>
         </div>
 
-        <div>
-          <label className="input bg-white border border-gray-300 rounded-lg px-3 py-2 flex items-center">
+        <div className='w-full sm:w-auto'>
+          <label className="input bg-white border border-gray-300 rounded-lg px-3 py-2 flex items-center w-full">
             <svg className="h-[1em] opacity-50" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
               <g
                 strokeLinejoin="round"
@@ -33,41 +41,32 @@ const Apps = () => {
                 <path d="m21 21-4.3-4.3"></path>
               </g>
             </svg>
-            <input type="search" placeholder="Search Apps" />
+            <input
+              type="search"
+              placeholder="Search Apps"
+              value={searchTerm}
+              onChange={(e) => setSearchTerm(e.target.value)}
+              className="ml-2 outline-none flex-1 min-w-0"
+            />
           </label>
         </div>
       </div>
 
-      <Suspense fallback={<div>loading</div>}>
+      <Suspense fallback={<div className="text-center py-8">loading</div>}>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-6 md:gap-8">
-          {appData.map((singleApp) => (
-            <App key={singleApp.id} singleApp={singleApp} />
-          ))}
-        </div>
+        {filteredApps.length > 0 ? (
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4 md:gap-6 lg:gap-8">
+            {filteredApps.map((singleApp) => (
+              <App key={singleApp.id} singleApp={singleApp} />
+            ))}
+          </div>
+        ) : (
+          <div className="text-center py-10 text-gray-500 text-lg">
+            No apps found for "{searchTerm}"
+          </div>
+        )}
 
       </Suspense>
-
-
-      {/* <Suspense fallback={
-        <div className="flex justify-center items-center h-40">
-          <img
-            src={spinner}
-            alt="Loading..."
-            className="w-16 h-16 animate-spin"
-          />
-        </div>
-      }>
-
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-6 md:gap-8">
-          {appData.map((singleApp) => (
-            <App key={singleApp.id} singleApp={singleApp} />
-          ))}
-        </div>
-
-      </Suspense> */}
-
-
     </div>
   );
 };
