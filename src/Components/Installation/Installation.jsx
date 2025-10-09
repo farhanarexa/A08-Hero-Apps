@@ -35,19 +35,19 @@ const Installation = () => {
     };
 
     return (
-        <div className="container mx-auto px-6 py-8 min-h-screen">
-            <h2 className="text-3xl font-bold text-center mb-2">Your Installed Apps</h2>
-            <p className="text-[#627382] text-center mb-8">Explore All Trending Apps on the Market developed by us</p>
+        <div className="container mx-auto px-4 sm:px-6 py-8 min-h-screen">
+            <h2 className="text-2xl sm:text-3xl font-bold text-center mb-2">Your Installed Apps</h2>
+            <p className="text-[#627382] text-center mb-8 text-sm sm:text-base">Explore All Trending Apps on the Market developed by us</p>
 
-            <div className="flex justify-between items-center mb-4">
-                <p className="text-lg font-medium text-gray-700">
+            <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 mb-4">
+                <p className="text-base font-medium text-gray-700">
                     ({sortedApps.length}) App{sortedApps.length !== 1 ? 's' : ''} Found
                 </p>
 
                 <select
                     value={sortOption}
                     onChange={(e) => setSortOption(e.target.value)}
-                    className="border border-gray-300 rounded px-3 py-1 text-sm focus:outline-none"
+                    className="border border-gray-300 rounded px-3 py-1 text-sm focus:outline-none w-full sm:w-auto"
                 >
                     <option value="downloads-asc">Sort by Downloads</option>
                     <option value="downloads-desc">High-Low: Downloads</option>
@@ -62,12 +62,12 @@ const Installation = () => {
             <div className="bg-white rounded-lg shadow overflow-hidden">
                 {sortedApps.length > 0 ? (
                     sortedApps.map((app) => (
-                        <div key={app.id} className="flex items-center justify-between p-4 border-b border-gray-100 hover:bg-gray-50">
-                            <div className="flex items-center gap-3">
+                        <div key={app.id} className="flex flex-col sm:flex-row items-start sm:items-center justify-between p-4 border-b border-gray-100 hover:bg-gray-50 gap-4">
+                            <div className="flex items-center gap-3 w-full sm:w-auto">
                                 <img src={app.image} alt={app.title} className="w-12 h-12 rounded object-cover" />
                                 <div>
-                                    <h3 className="font-semibold text-gray-800">{app.title}</h3>
-                                    <div className="flex items-center gap-2 mt-1 text-xs text-gray-500">
+                                    <h3 className="font-semibold text-gray-800 text-base">{app.title}</h3>
+                                    <div className="flex flex-wrap items-center gap-2 mt-1 text-xs text-gray-500">
                                         <span className="flex items-center gap-1">
                                             <img src={downloadIcon} alt="Downloads" className="w-3 h-3" />
                                             {formatNumber(app.downloads)}
@@ -83,7 +83,7 @@ const Installation = () => {
 
                             <button
                                 onClick={() => handleUninstall(app.id)}
-                                className="bg-green-500 hover:bg-green-600 text-white text-sm font-medium px-4 py-2 rounded transition"
+                                className="bg-green-500 hover:bg-green-600 text-white text-sm font-medium px-4 py-2 rounded transition w-full sm:w-auto"
                             >
                                 Uninstall
                             </button>
