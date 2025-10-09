@@ -24,3 +24,9 @@ nav a.active::after {
   background-image: linear-gradient(to right, #8856fd, #ab5bfb);
 }
 
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
