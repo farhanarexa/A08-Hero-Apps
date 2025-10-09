@@ -11,7 +11,7 @@ const ErrorPage = () => {
   return (
     <div className="text-center">
       <img
-        className="mt-20 w-1/2 mx-auto"
+        className="mt-20 w- mx-auto"
         src="https://i.postimg.cc/ncNbqjZ8/error-404.png"
         alt="404 Page Not Found"
       />
