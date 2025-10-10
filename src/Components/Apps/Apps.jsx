@@ -6,6 +6,7 @@ import { useLoaderData } from 'react-router';
 const Apps = () => {
   const appData = useLoaderData();
   const [searchTerm, setSearchTerm] = useState('');
+  const [isSearching, setIsSearching] = useState(false);
   const [isLoading, setIsLoading] = useState(true);
 
   useEffect(() => {
@@ -16,20 +17,23 @@ const Apps = () => {
   }, [appData]);
 
   const filteredApps = useMemo(() => {
-
     const safeAppData = Array.isArray(appData) ? appData : [];
     if (!searchTerm.trim()) return safeAppData;
     const term = searchTerm.toLowerCase();
     return safeAppData.filter(app => app.title?.toLowerCase().includes(term));
   }, [appData, searchTerm]);
-  if (isLoading || appData === undefined) {
+
+  const handleSearch = (e) => {
+    const value = e.target.value;
+    setSearchTerm(value);
+    setIsSearching(true);
+    setTimeout(() => setIsSearching(false), 200);
+  };
+
+  if (isLoading || appData === undefined || !Array.isArray(appData)) {
     return (
       <div className="container mx-auto px-4 py-20 text-center">
-        <img
-          src={logo}
-          alt="Loading..."
-          className="w-12 h-12 animate-spin d-block mx-auto"
-        />
+        <img src={logo} alt="Loading..." className="w-12 h-12 animate-spin mx-auto" />
         <p className="mt-4 text-gray-600">Loading apps...</p>
       </div>
     );
@@ -70,14 +74,18 @@ const Apps = () => {
               type="search"
               placeholder="Search Apps"
               value={searchTerm}
-              onChange={(e) => setSearchTerm(e.target.value)}
+              onChange={handleSearch}
               className="ml-2 outline-none flex-1 min-w-0"
             />
           </label>
         </div>
       </div>
 
-      {filteredApps.length > 0 ? (
+      {isSearching ? (
+        <div className="flex justify-center py-10">
+          <img src={logo} alt="Searching..." className="w-10 h-10 animate-spin" />
+        </div>
+      ) : filteredApps.length > 0 ? (
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4 md:gap-6 lg:gap-8">
           {filteredApps.map((singleApp) => (
             <App key={singleApp.id} singleApp={singleApp} />
