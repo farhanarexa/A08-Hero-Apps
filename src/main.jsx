@@ -1,8 +1,8 @@
-import { StrictMode } from 'react'
-import { createRoot } from 'react-dom/client'
-import './index.css'
-import App from './App.jsx'
-import { createBrowserRouter, Link, NavLink } from "react-router";
+import { StrictMode } from 'react';
+import { createRoot } from 'react-dom/client';
+import './index.css';
+import App from './App.jsx';
+import { createBrowserRouter } from "react-router";
 import { RouterProvider } from "react-router/dom";
 import Root from './Components/Root/Root.jsx';
 import Home from './Components/Home/Home.jsx';
@@ -11,8 +11,16 @@ import Apps from './Components/Apps/Apps.jsx';
 import AppDetails from './Components/Apps/AppDetails.jsx';
 import ErrorPage from './Components/ErrorPage/errorpage.jsx';
 
-
-
+const loadApps = () => {
+  return fetch('/apps.json')
+    .then(res => {
+      if (!res.ok) {
+        throw new Error("Failed to load apps");
+      }
+      return res.json();
+    });
+    
+};
 
 const router = createBrowserRouter([
   {
@@ -21,35 +29,36 @@ const router = createBrowserRouter([
     children: [
       {
         index: true,
-        loader: () => fetch('apps.json'),
+        loader: loadApps,
+
         Component: Home
       },
       {
         path: "apps",
-        loader: () => fetch('apps.json'),
+        loader: loadApps,
         Component: Apps
       },
-
       {
         path: "installation",
         Component: Installation
       },
       {
         path: "appdetails/:id",
-        loader: () => fetch('/apps.json'),
+        loader: loadApps,
         Component: AppDetails
       },
+
       {
         path: "*",
-       Component: ErrorPage
+        Component: ErrorPage
       }
     ]
-
   }
-])
+
+]);
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <RouterProvider router={router} />
   </StrictMode>,
-)
+);
