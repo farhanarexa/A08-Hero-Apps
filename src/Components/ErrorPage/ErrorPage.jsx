@@ -5,7 +5,7 @@ const ErrorPage = () => {
   const navigate = useNavigate();
 
   const handleGoBack = () => {
-    navigate(-1); // Navigate to the previous page
+    navigate(-1);
   };
 
   return (
@@ -20,11 +20,12 @@ const ErrorPage = () => {
         The page you are looking for is not available.
       </p>
       <button
-        className="mt-5 px-6 py-2 border border-gray-300 rounded-lg bg-gradient-to-r from-indigo-600 to-purple-600 text-white hover:bg-gradient-to-r hover:from-indigo-700 hover:to-purple-700 transition-colors w-full sm:w-auto"
+        className="mt-5 px-6 py-2 border border-gray-300 rounded-lg  bg-gradient-to-r from-indigo-600 to-purple-600 text-white  hover:bg-gradient-to-r hover:from-indigo-700 hover:to-purple-700 transition-colors w-full sm:w-auto"
         onClick={handleGoBack}
       >
         Go Back
       </button>
+
     </div>
   );
 };

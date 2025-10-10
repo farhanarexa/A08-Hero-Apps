@@ -17,6 +17,9 @@ const TrendingApps = () => {
       </div>
     </div>
   );
+
+
+  
 };
 
 export default TrendingApps;

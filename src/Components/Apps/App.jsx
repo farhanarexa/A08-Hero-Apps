@@ -40,12 +40,12 @@ const App = ({ singleApp }) => {
             </figure>
 
             <div className="card-body p-4 sm:p-5">
-                <h2 className="card-title text-lg sm:text-xl md:text-lg font-bold truncate">
+                <h2 className="card-title  text-lg sm:text-xl md:text-lg font-bold  truncate">
                     {title}
                 </h2>
                 
                 <div className="flex flex-col sm:flex-row justify-between gap-3 sm:gap-4 mt-4 sm:mt-5">
-                    <button className="flex justify-center items-end gap-2 rounded-lg bg-[#F1F5E8] px-2 py-1 sm:px-4 sm:py-3 text-xs sm:text-sm font-bold text-[#00D390] w-full sm:w-auto hover:bg-[#E1E8D8] transition-colors">
+                    <button className="flex justify-center   items-end gap-2 rounded-lg bg-[#F1F5E8] px-2 py-1 sm:px-4 sm:py-3 text-xs sm:text-sm font-bold text-[#00D390] w-full sm:w-auto hover:bg-[#E1E8D8] transition-colors ">
                         <img className="w-4 sm:w-5" src={Download} alt="Downloads" />
                         {formatNumber(downloads)}
                     </button>
@@ -58,6 +58,8 @@ const App = ({ singleApp }) => {
             </div>
         </div>
        </Link>
+
+       
     );
 };
 

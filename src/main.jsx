@@ -11,6 +11,7 @@ import Apps from './Components/Apps/Apps.jsx';
 import AppDetails from './Components/Apps/AppDetails.jsx';
 import ErrorPage from './Components/ErrorPage/errorpage.jsx';
 
+
 const loadApps = () => {
   return fetch('/apps.json')
     .then(res => {
@@ -56,6 +57,7 @@ const router = createBrowserRouter([
   }
 
 ]);
+
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>

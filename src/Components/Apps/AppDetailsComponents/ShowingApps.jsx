@@ -22,6 +22,7 @@ const ShowingApps = ({ singleApp }) => {
     }, [id]);
 
     const handleInstall = () => {
+
         setIsInstalled(true);
         setShowToast(true);
         const storedApps = JSON.parse(localStorage.getItem('storeApp') || '[]');
@@ -56,7 +57,8 @@ const ShowingApps = ({ singleApp }) => {
 
                         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-20 mt-8 md:mt-15">
                             <div>
-                                <img className="w-8 sm:w-10 mx-auto" src={download} alt="Downloads" />
+
+                                <img className="w-8 sm:w-10  mx-auto" src={download} alt="Downloads" />
                                 <p className="text-sm sm:text-base mt-2 text-center">Downloads</p>
                                 <p className="font-extrabold text-2xl sm:text-3xl mt-2 text-center">{formatNumber(downloads)}</p>
                             </div>
@@ -69,7 +71,7 @@ const ShowingApps = ({ singleApp }) => {
 
                             <div>
                                 <img className="w-8 sm:w-10 mx-auto" src={review} alt="Total Reviews" />
-                                <p className="text-sm sm:text-base mt-2 text-center">Total Reviews</p>
+                                <p className="text-sm sm:text-base  mt-2 text-center">Total Reviews</p>
                                 <p className="font-extrabold text-2xl sm:text-3xl mt-2 text-center">{formatNumber(reviews)}</p>
                             </div>
                         </div>
@@ -80,7 +82,7 @@ const ShowingApps = ({ singleApp }) => {
                             className={`mt-8 md:mt-10 text-base sm:text-lg p-3 rounded-lg font-bold transition-all w-full sm:w-auto ${
                                 isInstalled
                                     ? 'bg-gray-400 text-gray-200 cursor-not-allowed'
-                                    : 'bg-green-600 hover:bg-green-700 text-white'
+                                    : 'bg-green-600 hover:bg-green-700 text-white  '
                             }`}
                         >
                             {isInstalled ? 'Installed' : `Install Now (${size} MB)`}
