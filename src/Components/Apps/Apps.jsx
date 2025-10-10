@@ -32,9 +32,8 @@ const Apps = () => {
 
   if (isLoading || appData === undefined || !Array.isArray(appData)) {
     return (
-      <div className="container mx-auto px-4 py-20 text-center">
-        <img src={logo} alt="Loading..." className="w-12 h-12 animate-spin mx-auto" />
-        <p className="mt-4 text-gray-600">Loading apps...</p>
+      <div className="fixed inset-0 flex items-center justify-center bg-white z-50">
+        <img src={logo} alt="Loading..." className="w-12 h-12 animate-spin" />
       </div>
     );
   }
