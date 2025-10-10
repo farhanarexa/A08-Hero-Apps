@@ -114,10 +114,10 @@ const Installation = () => {
                 <select
                     value={sortOption}
                     onChange={(e) => setSortOption(e.target.value)}
-                    className="border border-gray-300 rounded px-3 py-1 text-sm focus:outline-none w-full sm:w-auto"
+                    className="border border-gray-300 rounded px-1 py-1 text-sm focus:outline-none w-full sm:w-auto"
                 >
                     <option value="downloads-asc">Sort by Downloads</option>
-                    <option value="downloads-desc ">High-Low: Downloads</option>
+                    <option value="downloads-desc">High-Low: Downloads</option>
                     <option value="downloads-asc">Low-High: Downloads</option>
                     <option value="size-desc">High-Low: Size</option>
                     <option value="size-asc">Low-High: Size</option>
